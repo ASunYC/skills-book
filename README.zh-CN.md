@@ -348,6 +348,8 @@ $env:GITHUB_TOKEN="your-github-token"
 | Stars 数量 | 24 小时 | 仅更新过期数据 |
 | 手动添加技能 | 永久 | 不被 fetch 覆盖 |
 
+如果搜索结果过旧，先运行 `node scripts/skills-book.mjs fetch --force`，再重新搜索。通过 `add` 添加的条目保存在 `manual-skills.json`，刷新索引时会保留；本地刷新也不会直接更新已发布的网站，仍需执行网站数据导出。
+
 ---
 
 ## ❓ 常见问题

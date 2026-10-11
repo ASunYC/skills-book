@@ -69,6 +69,16 @@ The core discovery CLI needs no `npm install`. The optional SQLite wiki workflow
 
 `fetch --force` downloads a fresh index; browsing commands then read the cache under `~/.claude/skills-book/cache/`. Set `GITHUB_TOKEN` when fetching large indexes to increase GitHub API limits. See the language-specific guides for cache behavior and configuration.
 
+If a search result looks stale, refresh the index and then query it again:
+
+```bash
+node scripts/skills-book.mjs fetch --force
+node scripts/skills-book.mjs search "testing"
+node scripts/skills-book.mjs info "stripe/reasoning"
+```
+
+Skills added with `add` are kept in `manual-skills.json` and survive a fetch. The cache is local to the machine running the CLI; refreshing it does not change the published website until the export is run in the site repository.
+
 ## Website data
 
 The skill index is maintained here. The static website is maintained in [ASunYC.github.io](https://github.com/ASunYC/ASunYC.github.io). To regenerate its Skills Shop export from a local checkout:

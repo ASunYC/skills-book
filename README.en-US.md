@@ -360,6 +360,8 @@ $env:GITHUB_TOKEN="your-github-token"
 | Stars cache | 24 hours | Updates only stale data |
 | Manual skills | Permanent | Preserved across `fetch` |
 
+If search results look stale, run `node scripts/skills-book.mjs fetch --force` before searching again. Entries added with `add` remain in `manual-skills.json`; a local refresh does not update the published website until the site export runs.
+
 ## FAQ
 
 ### Why can I not find a specific skill?
