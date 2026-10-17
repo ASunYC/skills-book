@@ -22,3 +22,4 @@ packages/platform/backend/data/
 .claude/*
 !.claude/commands/
 !.claude/commands/*.md
+.codegraph/
