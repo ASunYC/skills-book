@@ -67,6 +67,8 @@ After installing this repository as an agent skill, the `/skills-book` wrapper p
 
 The command definitions are in [`.claude/commands/skills-book.md`](./.claude/commands/skills-book.md), [`.codex/commands/skills-book.md`](./.codex/commands/skills-book.md), and [`.opencode/commands/skills-book.md`](./.opencode/commands/skills-book.md). Use the matching file when installing the slash command into a specific agent. The repository also includes the generic [command reference](./commands/skills-book.md).
 
+From a checkout, `node scripts/skills.mjs <command>` uses the same command wrapper without installing an agent integration. It accepts aliases such as `find` for `search`, `refresh` for `fetch`, and `query` for `wiki-query`; the underlying CLI remains `scripts/skills-book.mjs`.
+
 The core discovery CLI needs no `npm install`. The optional SQLite wiki workflow uses `llm-wiki-build-skill`; see the language-specific guides for setup and commands.
 
 `fetch --force` downloads a fresh index; browsing commands then read the cache under `~/.claude/skills-book/cache/`. Set `GITHUB_TOKEN` when fetching large indexes to increase GitHub API limits. See the language-specific guides for cache behavior and configuration.
